@@ -21,28 +21,28 @@ const lessons: Lesson[] = [
     title: 'Color Wheel',
     description: 'Design your own color wheel and learn how to mix primary and secondary colors.',
     image: colorWheelImg,
-    documentPath: '/plans/2nd Grade color wheel .pdf',
+    documentPath: '/plans/color-wheel.pdf',
   },
   {
     id: 2,
     title: 'Stencil & Street Art',
     description: 'A deep dive into positive and negative space through the creation of custom hand-cut stencils.',
     image: stencilsImg,
-    documentPath: '/plans/Stencil Transfer .pdf',
+    documentPath: '/plans/stencil-transfer.pdf',
   },
   {
     id: 3,
     title: 'Make your own paper journal',
     description: 'Create paper and sew together your own art journal for the school year.',
     image: journalImg,
-    documentPath: '/plans/6th. Creating your own journal:Paper.pdf',
+    documentPath: '/plans/journal.pdf',
   },
   {
     id: 4,
     title: 'Identity Masks',
     description: 'Learn how to express your self identity through color, texture, and sculpture.',
     image: maskImg,
-    documentPath: '/plans/4th-5th. Making Identity Masks.pdf',
+    documentPath: '/plans/identity-masks.pdf',
   },
 ];
 
