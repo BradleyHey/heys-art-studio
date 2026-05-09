@@ -1,0 +1,60 @@
+.header {
+  padding: 20px 0;
+  background: white;
+  box-shadow: var(--shadow-soft);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 2px solid var(--accent-mint);
+}
+
+.headerContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--heading-font);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.logo svg {
+  color: var(--accent-pink);
+}
+
+.navList {
+  display: flex;
+  gap: 32px;
+}
+
+.navList a {
+  font-family: var(--heading-font);
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 8px 16px;
+  border-radius: var(--border-radius-md);
+}
+
+.navList a:hover {
+  background-color: var(--accent-yellow);
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .navList {
+    gap: 12px;
+  }
+  .navList a {
+    font-size: 0.9rem;
+    padding: 4px 8px;
+  }
+  .logo span {
+    display: none;
+  }
+}

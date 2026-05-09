@@ -1,0 +1,145 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+}
+
+.heroContainer {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.content {
+  flex: 1;
+  z-index: 1;
+}
+
+.title {
+  font-size: 3.5rem;
+  line-height: 1.2;
+  margin-bottom: 24px;
+  color: #333;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  margin-bottom: 40px;
+  max-width: 600px;
+}
+
+.cta {
+  display: flex;
+  gap: 20px;
+}
+
+.button {
+  background-color: var(--accent-pink);
+  color: white;
+  padding: 16px 32px;
+  border-radius: var(--border-radius-lg);
+  font-weight: 700;
+  font-family: var(--heading-font);
+  font-size: 1.1rem;
+  box-shadow: 0 4px 0 #e6a5a1;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #e6a5a1;
+}
+
+.buttonSecondary {
+  background-color: var(--accent-mint);
+  color: #333;
+  padding: 16px 32px;
+  border-radius: var(--border-radius-lg);
+  font-weight: 700;
+  font-family: var(--heading-font);
+  font-size: 1.1rem;
+  box-shadow: 0 4px 0 #cad9b5;
+}
+
+.buttonSecondary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #cad9b5;
+}
+
+.imagePlaceholder {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.artCard {
+  width: 350px;
+  height: 450px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: var(--shadow-soft);
+  transform: rotate(3deg);
+  border: 15px solid white;
+  outline: 1px solid #ddd;
+}
+
+.artInner {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--accent-lavender), var(--accent-mint), var(--accent-yellow));
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.heroImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.blob1 {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: var(--accent-yellow);
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+  top: -100px;
+  right: -100px;
+  opacity: 0.4;
+  filter: blur(50px);
+}
+
+.blob2 {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: var(--accent-mint);
+  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  bottom: -150px;
+  left: -150px;
+  opacity: 0.3;
+  filter: blur(60px);
+}
+
+@media (max-width: 992px) {
+  .heroContainer {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+  
+  .title {
+    font-size: 2.5rem;
+  }
+  
+  .cta {
+    justify-content: center;
+  }
+  
+  .imagePlaceholder {
+    display: none;
+  }
+}

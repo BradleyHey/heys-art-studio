@@ -1,0 +1,30 @@
+.footer {
+  background-color: white;
+  padding: 40px 0;
+  border-top: 2px solid var(--accent-mint);
+}
+
+.footerContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #888;
+  font-weight: 600;
+}
+
+.socials {
+  display: flex;
+  gap: 24px;
+}
+
+.socials a:hover {
+  color: var(--accent-pink);
+}
+
+@media (max-width: 768px) {
+  .footerContainer {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+}
